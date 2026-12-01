@@ -8,11 +8,7 @@ Aquí teniu disponible una relació de conferències tècniques i de grups de me
 
 ## Propers events destacats ![New](https://img.shields.io/badge/LASTCALL-FCC624?style=for-the-badge&logo=SLASTCALL&logoColor=black)
 
-- [.NET Conf - Online: 10-13 de novembre](https://dotnet.microsoft.com/es-es/conf) ![ONLINE](https://img.shields.io/badge/ONLINE-27ADF5?style=for-the-badge&logo=SLASTCALL&logoColor=black)
-- [AI Virtual Days - Online: 13-14 de novembre](https://www.eventbrite.es/e/entradas-ai-virtual-days-2026-2001083241844) ![ONLINE](https://img.shields.io/badge/ONLINE-27ADF5?style=for-the-badge&logo=SLASTCALL&logoColor=black)
-- [BCWaves - Barcelona: 14 de novembre](https://www.linkedin.com/company/bc-waves-bcn/)
-- [a11yconf -Zaragoza 28 de novembre](https://2026.a11yconf.com/)
-- [DevFest Barcelona - 28 de novembre](https://gdg.barcelona/ca/)
+- [DevFest GDG on Campus UOC 2026: 12 de desembre](https://gdg.community.dev/events/details/google-gdg-on-campus-uoc-barcelona-spain-presents-devfest-gdg-on-campus-uoc-2026/) - ONLINE
 - [Net Core Conf - Barcelona: 12 de desembre](https://www.netcoreconf.com/)
 
 ## [Conferències](conferencies.md)
@@ -25,4 +21,4 @@ Selecció de grups temàtics a Meetup de la zona de Barcelona i rodalies que org
 
 Contacte: <carlos.martinez@mataro.epiaedu.cat>
 
-Darrera actualització: 09/11/2026
+Darrera actualització: 01/12/2026
