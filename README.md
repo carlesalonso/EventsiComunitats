@@ -8,8 +8,7 @@ Aquí teniu disponible una relació de conferències tècniques i de grups de me
 
 ## Propers events destacats ![New](https://img.shields.io/badge/LASTCALL-FCC624?style=for-the-badge&logo=SLASTCALL&logoColor=black)
 
-- [DevFest GDG on Campus UOC 2026: 12 de desembre](https://gdg.community.dev/events/details/google-gdg-on-campus-uoc-barcelona-spain-presents-devfest-gdg-on-campus-uoc-2026/) - ONLINE
-- [Net Core Conf - Barcelona: 12 de desembre](https://www.netcoreconf.com/)
+- [Global Power Platform Bootcamp Barcelona 2027: 20 de febrer](https://www.eventbrite.es/e/global-power-platform-bootcamp-barcelona-2027-tickets-2000121666747)
 
 ## [Conferències](conferencies.md)
 
@@ -21,4 +20,4 @@ Selecció de grups temàtics a Meetup de la zona de Barcelona i rodalies que org
 
 Contacte: <carlos.martinez@mataro.epiaedu.cat>
 
-Darrera actualització: 01/12/2026
+Darrera actualització: 14/12/2026
